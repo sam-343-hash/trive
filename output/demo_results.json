@@ -1,0 +1,59 @@
+[
+  {
+    "case": "Gaussian blur sigma=1.5",
+    "blurred": {
+      "psnr": 38.34,
+      "ssim": 0.9279,
+      "f99": 0.1511
+    },
+    "unsharp_mask": {
+      "psnr": 36.49,
+      "ssim": 0.8518,
+      "f99": 0.4497
+    },
+    "cnn": {
+      "psnr": 39.12,
+      "ssim": 0.9369,
+      "f99": 0.1689
+    },
+    "truth_f99": 0.4044
+  },
+  {
+    "case": "Gaussian blur sigma=2.0",
+    "blurred": {
+      "psnr": 37.17,
+      "ssim": 0.9127,
+      "f99": 0.1375
+    },
+    "unsharp_mask": {
+      "psnr": 35.75,
+      "ssim": 0.8337,
+      "f99": 0.4536
+    },
+    "cnn": {
+      "psnr": 38.23,
+      "ssim": 0.9229,
+      "f99": 0.1571
+    },
+    "truth_f99": 0.4044
+  },
+  {
+    "case": "Motion blur",
+    "blurred": {
+      "psnr": 36.25,
+      "ssim": 0.9025,
+      "f99": 0.2206
+    },
+    "unsharp_mask": {
+      "psnr": 34.54,
+      "ssim": 0.8127,
+      "f99": 0.4552
+    },
+    "cnn": {
+      "psnr": 36.42,
+      "ssim": 0.9004,
+      "f99": 0.2037
+    },
+    "truth_f99": 0.4044
+  }
+]

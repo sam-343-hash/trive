@@ -1,0 +1,31 @@
+{
+  "before": {
+    "dominant_freq_cpp": 0.10044836617674836,
+    "dominant_wavelength_px": 9.955363517216455,
+    "dominant_angle_deg": -26.56505117707799,
+    "f99_cpp": 0.10643521278903614,
+    "f999_cpp": 0.461976871985019,
+    "centroid_cpp": 0.021047475771127665,
+    "laplacian_var": 0.00035417191449994183
+  },
+  "after": {
+    "dominant_freq_cpp": 0.10044836617674836,
+    "dominant_wavelength_px": 9.955363517216455,
+    "dominant_angle_deg": -26.56505117707799,
+    "f99_cpp": 0.13765053262822224,
+    "f999_cpp": 0.4429271154352295,
+    "centroid_cpp": 0.024491983106108617,
+    "laplacian_var": 0.00030281556101046346
+  },
+  "sharpness_gain_f99": 1.293280005941808,
+  "physical_after": {
+    "wavelength": 4.977681758608227,
+    "spatial_frequency_per_unit": 0.20089673235349673,
+    "wavenumber_rad_per_unit": 1.2622713969838806,
+    "finest_resolved_scale": 3.6323869617739923,
+    "temporal_frequency_hz": 0.6026901970604902,
+    "period_s": 1.6592272528694092,
+    "angular_frequency": 3.7868141909516417
+  },
+  "unit": "km"
+}
